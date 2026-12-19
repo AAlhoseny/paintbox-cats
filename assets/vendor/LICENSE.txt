@@ -3,6 +3,7 @@ Copyright 2023 The Babylon.js team
 
 Babylon.js Core and glTF 2.0 Loader 9.39.0
 Adapted for Paintbox Cats. Bundled and minified for WebGL and NullEngine. WGSL, non-browser texture loaders and OpenPBR excluded.
+The Y8 edition uses standard WebGL VENDOR and RENDERER queries for diagnostics and omits the deprecated unmasked renderer extension.
 
 # Apache License 2.0 (Apache)
 
